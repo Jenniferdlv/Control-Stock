@@ -127,3 +127,8 @@ npm test
 ## Documentación de la API
 
 El contrato de endpoints, respuestas y errores está documentado en [`docs/api.md`](docs/api.md).
+
+## Despliegue
+
+- **Frontend:** _(Completar con URL de Vercel)_
+- **Backend / API:** _(Completar con URL de Render/Railway)_
