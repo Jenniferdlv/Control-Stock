@@ -1,0 +1,4 @@
+## Revisión y corrección aplicada
+
+- **Problema detectado:** Al ajustar la paleta visual ("Galaxia Violeta") y validar el comportamiento en entorno de pruebas y nube, se detectó que la regla de alerta de inventario debía evaluarse estrictamente como `stock < stockMinimo` (sin incluir igualdad) y que las variables de entorno (`CORS_ORIGIN` y `VITE_API_URL`) debían quedar desacopladas de `localhost` para permitir el despliegue público sin romper los selectores de los tests en Vitest.
+- **Solución:** Se verificó la condición estricta `<` en la lógica de negocio y se aislaron los cambios visuales en `styles.css` manteniendo intactos los textos y atributos consultados por los tests del frontend.
