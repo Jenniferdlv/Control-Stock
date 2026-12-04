@@ -128,7 +128,8 @@ npm test
 
 El contrato de endpoints, respuestas y errores está documentado en [`docs/api.md`](docs/api.md).
 
+
 ## Despliegue
 
-- **Frontend:** _(Completar con URL de Vercel)_
-- **Backend / API:** _(Completar con URL de Render/Railway)_
+* **Frontend (Vercel):** https://control-stock-gilt.vercel.app
+* **Backend / API (Render):** https://control-stock-api-tdbw.onrender.com
