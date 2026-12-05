@@ -32,9 +32,12 @@ Planificar y construir el backend completo de la app **Control de Stock**  a par
 ### Resultado y evidencias
 - Plan aprobado y backend implementado en capas (`models`, `validators`, `services`, `controllers`, `routes`, `middleware`, `config`).
 - Documentación de endpoints generada en `backend/api.md`.
+
 - **Iteración de diagnóstico (tests):** Al ejecutar `npm test` en Windows, `MongoMemoryServer` superó los `10000ms` por defecto en el hook `beforeAll`. Se ajustó `vitest.config.js` (`hookTimeout` / ejecución secuencial) y `tests/setup.js` (`mongoServer?.stop()`) sin modificar la lógica de negocio ni las aserciones de prueba.
 - **Verificación:** `npm test` ejecutado con **47/47 tests de integración pasando** (`health.test.js` y `products.test.js`).
+
 - **Capturas:**
+
   - Planificación: `docs/capturas/01 plan back` a `04`
   - Ejecución de tests en verde: `docs/capturas/05-tests-backend.png` 
 
